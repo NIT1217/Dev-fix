@@ -1,0 +1,4 @@
+sqlalchemy sqlalchemy[asyncio]
+fastapi
+Pydantic
+scarlete
