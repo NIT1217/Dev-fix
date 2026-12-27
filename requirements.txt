@@ -1,4 +1,6 @@
 sqlalchemy sqlalchemy[asyncio]
 fastapi
 Pydantic
-scarlete
+starlete
+aiosqlite
+greenlet
