@@ -4,3 +4,8 @@ Pydantic
 starlete
 aiosqlite
 greenlet
+pydantic-settings # we use this instead of .env file - because pydantic setting  does data-validation on secet key easily
+pillow
+
+
+#blog.db file created during execution is our current datat-base
