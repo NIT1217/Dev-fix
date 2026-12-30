@@ -7,6 +7,7 @@ class Settings(BaseSettings):
         env_file=".env",
         env_file_encoding="utf-8",
     )
+    database_url:str
 
     secret_key: SecretStr
     algorithm: str = "HS256"
@@ -14,6 +15,19 @@ class Settings(BaseSettings):
 
     max_upload_size_bytes: int = 5 * 1024 * 1024
     posts_per_page:int=10
+    #to reset the password the token must last for the 60 min
+    reset_token_expire_minutes:int=60
+    
+    ## Email Configuration Settings
+    mail_server: str = "localhost"
+    #this is the standart port of smtp
+    mail_port: int = 587
+    mail_username: str = ""
+    mail_password: SecretStr = SecretStr("")
+    mail_from: str = "noreply@example.com"
+    mail_use_tls: bool = True
+
+    frontend_url: str = "http://localhost:8000"
 
 
 settings = Settings()  # type: ignore[call-arg] # Loaded from .env file

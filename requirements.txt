@@ -7,5 +7,14 @@ greenlet
 pydantic-settings # we use this instead of .env file - because pydantic setting  does data-validation on secet key easily
 pillow
 
+#python has its own smtplib- it is asynchronous
+# we need asynchronous -so we are using aiosmtplib
+aiosmtplib: for the password reset
 
-#blog.db file created during execution is our current datat-base
+# for the emailvalidator
+email-validator
+alembic
+
+# driver to connect python with the postgres
+"psycopg[binary]"
+
