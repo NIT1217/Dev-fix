@@ -14,6 +14,7 @@ aiosmtplib: for the password reset
 # for the emailvalidator
 email-validator
 alembic
+boto3
 
 # driver to connect python with the postgres
 "psycopg[binary]"
